@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Matheus.css">
+    <title>Uma Mensagem Especial</title>
+</head>
+<body class="body">
+    <main class="container">
+        <!-- Estado inicial - Simples -->
+        <div class="initial-state" id="initialState">
+            <div class="heart-button" id="heartButton">
+                <span class="heart">❤️</span>
+            </div>
+            <p class="initial-text">Clique no coração</p>
+        </div>
+
+        <!-- Estado revelado - Mensagem -->
+        <div class="reveal-state hidden" id="revealState">
+            <button class="close-btn" id="closeBtn">✕</button>
+            
+            <div class="message-box">
+                <h1 class="reveal-title">Uma coisa simples, mas importante</h1>
+                
+                <div class="message-content">
+                    <p>Eu te achei uma pessoa interessante e muito inteligente.</p>
+                    <p>Mesmo a gente ainda não se conhecendo de verdade,</p>
+                    <p>eu gostei das nossas pequenas conversas, sua personalidade e do seu jeito.</p>
+                    <p>Eu adoraria ter a chance de te conhecer melhor,</p>
+                    <p class="highlight"> Você toparia conversar e ver onde isso pode chegar?</p>
+                </div>
+
+                <div class="signature">
+                    <p>Com todo o meu coração,</p>
+                    <p class="name">Um admirador</p>
+                </div>
+
+                <div class="button-group">
+                    <button class="response-btn btn-yes" id="btnYes">Sim 💫</button>
+                    <button class="response-btn btn-no" id="btnNo">Não 😕</button>
+                </div>
+            </div>
+
+            <!-- Confetes animados -->
+            <div class="confetti-container" id="confettiContainer"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
